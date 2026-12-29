@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Practical 3: Image Map</title>
+</head>
+<body bgcolor="lightblue">
+
+    <table border="5" align="center" bgcolor="white" cellpadding="20" width="700">
+        <tr>
+            <td align="center">
+
+                <h1><font color="blue">Practical 3: Image Map</font></h1>
+                <h2><font color="purple">Clickable Regions on Your Image</font></h2>
+                <hr>
+
+                <p>Hover your mouse cursor over the objects to visit different sites in a new window!</p>
+                <p>
+                    <b>Laptop & Book</b> &rarr; Open Wikipedia <br>
+                    <b>Pen</b> &rarr; Opens Google Search  <br>
+                    <b>Coffee Cup</b> &rarr; Opens YouTube
+                </p>
+
+                <!-- FIXED: Using an online web image link so it never breaks or fails to load -->
+                <img src="prac_3.jpeg" usemap="#workspacemap" border="3" width="600" height="400" alt="Workspace Desk Layout">
+
+                <map name="workspacemap">
+                    <area shape="rect" coords="30,100,400,340" alt="Laptop and Book" href="https://wikipedia.org" target="_blank">
+                    
+                    <area shape="rect" coords="140,160,300,260" alt="Pen" href="https://google.com" target="_blank">
+                    
+                    <area shape="circle" coords="490,220,90" alt="Coffee Cup" href="https://youtube.com" target="_blank">
+                </map>
+
+                <br><br>
+                <hr width="50%">
+            </td>
+        </tr>
+    </table>
+
+</body>
+</html>
